@@ -1,0 +1,14 @@
+# Database configuration
+config.php
+
+# PHP related
+composer.lock
+vendor/
+.php_cs.cache
+.phpunit.result.cache
+
+# XAMPP/OS specific
+.DS_Store
+Thumbs.db
+error_log
+php_errors.log
